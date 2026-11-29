@@ -1,7 +1,7 @@
 
 +++
 title = "I Moved My AI Agents' CI From GitHub Actions to RWX. Nearly 3x Faster"
-date = 2026-11-30T16:00:00+00:00
+date = 2026-11-30T15:00:00+00:00
 draft = false
 +++
 
