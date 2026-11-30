@@ -5,6 +5,30 @@ title = ""
 
 # Latest Posts
 
+<a href="/ci-cd/i-moved-my-ai-agents-ci-from-github-actions-to-rwx-nearly-3x-faster"><img src="/ci-cd/i-moved-my-ai-agents-ci-from-github-actions-to-rwx-nearly-3x-faster/thumbnail.jpg" style="width:50%; float:right; padding: 10px"></a>
+
+## [I Moved My AI Agents' CI From GitHub Actions to RWX. Nearly 3x Faster](/ci-cd/i-moved-my-ai-agents-ci-from-github-actions-to-rwx-nearly-3x-faster)
+
+My AI agents were waiting more than twenty minutes for CI. That's the median. One in ten pull requests waited the better part of an hour.
+
+
+And some were waiting, the machine they were running on was choking, with a load average of sixty to eighty on sixteen cores, because agents were compiling the same Rust project and running thousands of tests on the same box.
+
+![](rwx-load-intro.png)
+
+I wanted to move CI out of GitHub Actions, and the agents' heavy builds and tests off my machine. One tool promised to do both, and I was skeptical it would work. So I ran it for two weeks on a real project with real agents, and I measured it against GitHub Actions and against running everything locally.
+
+
+The results? CI became **nearly three times faster**, and for the slowest pull requests, five times faster. And with the agents' builds and tests running somewhere else, my machine spent **half as much time overloaded**, with the same number of agents working.
+
+
+I'm still using it. But **it's not for everyone**. You'll see where it's faster, where its main selling point did nothing for me, and what it costs. And by the end of this video, you'll know whether it's for you.
+
+**[Full article >>](/ci-cd/i-moved-my-ai-agents-ci-from-github-actions-to-rwx-nearly-3x-faster)**
+
+---
+
+
 <a href="/observability/agent-observability-41-problems-my-ai-agents-never-told-me-about"><img src="/observability/agent-observability-41-problems-my-ai-agents-never-told-me-about/thumbnail.jpg" style="width:50%; float:right; padding: 10px"></a>
 
 ## [Agent Observability: 41 Problems My AI Agents Never Told Me About](/observability/agent-observability-41-problems-my-ai-agents-never-told-me-about)
@@ -25,6 +49,7 @@ That's what this video is about: improving agent workflows when nobody is watchi
 ---
 
 
+
 <a href="/devops/ai-agents-in-kubernetes-without-laptop-credentials-feat-kaop"><img src="/devops/ai-agents-in-kubernetes-without-laptop-credentials-feat-kaop/thumbnail.jpg" style="width:50%; float:right; padding: 10px"></a>
 
 ## [AI Agents in Kubernetes Without Laptop Credentials (feat. KAOP)](/devops/ai-agents-in-kubernetes-without-laptop-credentials-feat-kaop)
@@ -42,6 +67,7 @@ So, do we need a platform at all? What changes when there is one? And is KAOP th
 
 
 
+
 <a href="/development/how-i-manage-ai-agents-at-scale-prompting-is-no-longer-the-problem"><img src="/development/how-i-manage-ai-agents-at-scale-prompting-is-no-longer-the-problem/thumbnail.jpg" style="width:50%; float:right; padding: 10px"></a>
 
 ## [How I Manage AI Agents at Scale (Prompting Is No Longer the Problem)](/development/how-i-manage-ai-agents-at-scale-prompting-is-no-longer-the-problem)
@@ -55,6 +81,7 @@ That is what this video is about: how the way we instruct agents changes as we g
 **[Full article >>](/development/how-i-manage-ai-agents-at-scale-prompting-is-no-longer-the-problem)**
 
 ---
+
 
 
 
@@ -83,6 +110,7 @@ So tonight I'll tell you where Kubernetes actually came from, why Google gave aw
 
 
 
+
 <a href="/development/how-i-manage-45-ai-agents-across-3-machines"><img src="/development/how-i-manage-45-ai-agents-across-3-machines/thumbnail.jpg" style="width:50%; float:right; padding: 10px"></a>
 
 ## [How I Manage 45 AI Agents Across 3 Machines](/development/how-i-manage-45-ai-agents-across-3-machines)
@@ -102,6 +130,7 @@ What I want to show you is how that team grows. From a single agent I have to ba
 **[Full article >>](/development/how-i-manage-45-ai-agents-across-3-machines)**
 
 ---
+
 
 
 
@@ -134,6 +163,7 @@ That's what I wanted to find out. Whether I can borrow somebody else's machines 
 
 
 
+
 <a href="/ai/ai-pentesting-found-real-kubernetes-exploits-in-3-hours"><img src="/ai/ai-pentesting-found-real-kubernetes-exploits-in-3-hours/thumbnail.jpg" style="width:50%; float:right; padding: 10px"></a>
 
 ## [AI Pentesting Found Real Kubernetes Exploits in 3 Hours for $2](/ai/ai-pentesting-found-real-kubernetes-exploits-in-3-hours)
@@ -149,6 +179,7 @@ So this video is about what changes when that pentester is an AI. I'm going to p
 **[Full article >>](/ai/ai-pentesting-found-real-kubernetes-exploits-in-3-hours)**
 
 ---
+
 
 
 
@@ -184,6 +215,7 @@ Those two facts are the same story.
 
 
 
+
 <a href="/ai/kubernetes-gpu-autoscaling-why-scale-to-zero-costs-you-10-minutes-per-request"><img src="/ai/kubernetes-gpu-autoscaling-why-scale-to-zero-costs-you-10-minutes-per-request/thumbnail.jpg" style="width:50%; float:right; padding: 10px"></a>
 
 ## [Kubernetes GPU Autoscaling: Why Scale to Zero Costs You 10 Minutes Per Request](/ai/kubernetes-gpu-autoscaling-why-scale-to-zero-costs-you-10-minutes-per-request)
@@ -195,31 +227,5 @@ That is the price of turning a GPU off when nobody is using it, and turning it o
 So this is that trade, measured rather than argued. What scale to zero actually saves, what those ten minutes are made of, which parts of them you can attack, and when you have to ask for more.
 
 **[Full article >>](/ai/kubernetes-gpu-autoscaling-why-scale-to-zero-costs-you-10-minutes-per-request)**
-
----
-
-
-
-
-
-
-
-<a href="/bedtime/stack-overflow-is-dying-and-chatgpt-killed-it"><img src="/bedtime/stack-overflow-is-dying-and-chatgpt-killed-it/thumbnail.png" style="width:50%; float:right; padding: 10px"></a>
-
-## [Stack Overflow Is Dying and ChatGPT Killed It](/bedtime/stack-overflow-is-dying-and-chatgpt-killed-it)
-
-
-Gather round. Get comfortable, kids. Tonight, I'm going to read you a bedtime story.
-
-This is the story of Stack Overflow. The machine that taught a generation of programmers how to copy and paste.
-
-
-And you know Stack Overflow. Unless you started programming very recently, you have found the answer to a problem on Stack Overflow, copied the solution into your code, and accepted the praise when everything worked. That's all right. I won't tell anyone.
-
-For a generation, Stack Overflow was the most important tool developers pretended they were not using. Now it is fading, and nobody knows whether it will reinvent itself or become a footnote in the history of the industry it helped build.
-
-So tonight, I will tell you how Stack Overflow came into being, why it worked so well, what went wrong, and what it is trying to become next.
-
-**[Full article >>](/bedtime/stack-overflow-is-dying-and-chatgpt-killed-it)**
 
 ---
