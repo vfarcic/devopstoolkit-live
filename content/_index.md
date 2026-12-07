@@ -5,6 +5,27 @@ title = ""
 
 # Latest Posts
 
+<a href="/ai/i-expected-open-weight-coding-models-to-be-cheaper-they-cost-2x-more"><img src="/ai/i-expected-open-weight-coding-models-to-be-cheaper-they-cost-2x-more/thumbnail.jpg" style="width:50%; float:right; padding: 10px"></a>
+
+## [I Expected Open-Weight Coding Models to Be Cheaper. They Cost 2x More](/ai/i-expected-open-weight-coding-models-to-be-cheaper-they-cost-2x-more)
+
+Open-weight models have a reputation. They're a bit behind the best proprietary models, and a lot cheaper. So I put two of the best of them against two OpenAI models, on real issues in a real repository, and asked three questions.
+
+
+**Are they really cheaper? Are they really behind?** And if the answer to either is no, **why would you use them?**
+
+
+The first answer surprised me. Both open-weight models **cost more than twice as much** as an OpenAI model that lists at the same price per token. One of them lists cheaper, and it still cost more. **Price per token is not price per task.** How many tokens a model burns, how long it works, and which line of the price list you actually pay decide the bill, and none of that is on the price page.
+
+The second answer depends on who's grading. The open-weight models broke the build less often than both OpenAI models, and one of them was the only model that respected the project's architecture. Yet the AI judges still ranked it below both OpenAI models, and both were less often ready to merge. Meanwhile, OpenAI's most expensive model spent more than twice as much addressing review comments on one change as it did writing it.
+
+By the end of this video, you'll know which of those reputations hold up, what these models really cost per task rather than per token, and when it makes sense to use them anyway.
+
+**[Full article >>](/ai/i-expected-open-weight-coding-models-to-be-cheaper-they-cost-2x-more)**
+
+---
+
+
 <a href="/ci-cd/i-moved-my-ai-agents-ci-from-github-actions-to-rwx-nearly-3x-faster"><img src="/ci-cd/i-moved-my-ai-agents-ci-from-github-actions-to-rwx-nearly-3x-faster/thumbnail.jpg" style="width:50%; float:right; padding: 10px"></a>
 
 ## [I Moved My AI Agents' CI From GitHub Actions to RWX. Nearly 3x Faster](/ci-cd/i-moved-my-ai-agents-ci-from-github-actions-to-rwx-nearly-3x-faster)
@@ -29,6 +50,7 @@ I'm still using it. But **it's not for everyone**. You'll see where it's faster,
 ---
 
 
+
 <a href="/observability/agent-observability-41-problems-my-ai-agents-never-told-me-about"><img src="/observability/agent-observability-41-problems-my-ai-agents-never-told-me-about/thumbnail.jpg" style="width:50%; float:right; padding: 10px"></a>
 
 ## [Agent Observability: 41 Problems My AI Agents Never Told Me About](/observability/agent-observability-41-problems-my-ai-agents-never-told-me-about)
@@ -50,6 +72,7 @@ That's what this video is about: improving agent workflows when nobody is watchi
 
 
 
+
 <a href="/devops/ai-agents-in-kubernetes-without-laptop-credentials-feat-kaop"><img src="/devops/ai-agents-in-kubernetes-without-laptop-credentials-feat-kaop/thumbnail.jpg" style="width:50%; float:right; padding: 10px"></a>
 
 ## [AI Agents in Kubernetes Without Laptop Credentials (feat. KAOP)](/devops/ai-agents-in-kubernetes-without-laptop-credentials-feat-kaop)
@@ -68,6 +91,7 @@ So, do we need a platform at all? What changes when there is one? And is KAOP th
 
 
 
+
 <a href="/development/how-i-manage-ai-agents-at-scale-prompting-is-no-longer-the-problem"><img src="/development/how-i-manage-ai-agents-at-scale-prompting-is-no-longer-the-problem/thumbnail.jpg" style="width:50%; float:right; padding: 10px"></a>
 
 ## [How I Manage AI Agents at Scale (Prompting Is No Longer the Problem)](/development/how-i-manage-ai-agents-at-scale-prompting-is-no-longer-the-problem)
@@ -81,6 +105,7 @@ That is what this video is about: how the way we instruct agents changes as we g
 **[Full article >>](/development/how-i-manage-ai-agents-at-scale-prompting-is-no-longer-the-problem)**
 
 ---
+
 
 
 
@@ -111,6 +136,7 @@ So tonight I'll tell you where Kubernetes actually came from, why Google gave aw
 
 
 
+
 <a href="/development/how-i-manage-45-ai-agents-across-3-machines"><img src="/development/how-i-manage-45-ai-agents-across-3-machines/thumbnail.jpg" style="width:50%; float:right; padding: 10px"></a>
 
 ## [How I Manage 45 AI Agents Across 3 Machines](/development/how-i-manage-45-ai-agents-across-3-machines)
@@ -130,6 +156,7 @@ What I want to show you is how that team grows. From a single agent I have to ba
 **[Full article >>](/development/how-i-manage-45-ai-agents-across-3-machines)**
 
 ---
+
 
 
 
@@ -164,6 +191,7 @@ That's what I wanted to find out. Whether I can borrow somebody else's machines 
 
 
 
+
 <a href="/ai/ai-pentesting-found-real-kubernetes-exploits-in-3-hours"><img src="/ai/ai-pentesting-found-real-kubernetes-exploits-in-3-hours/thumbnail.jpg" style="width:50%; float:right; padding: 10px"></a>
 
 ## [AI Pentesting Found Real Kubernetes Exploits in 3 Hours for $2](/ai/ai-pentesting-found-real-kubernetes-exploits-in-3-hours)
@@ -179,6 +207,7 @@ So this video is about what changes when that pentester is an AI. I'm going to p
 **[Full article >>](/ai/ai-pentesting-found-real-kubernetes-exploits-in-3-hours)**
 
 ---
+
 
 
 
@@ -207,25 +236,5 @@ Some of you deployed to it every day. Some of you have never heard the name.
 Those two facts are the same story.
 
 **[Full article >>](/bedtime/heroku-is-dead-and-it-taught-us-everything-we-know)**
-
----
-
-
-
-
-
-
-
-<a href="/ai/kubernetes-gpu-autoscaling-why-scale-to-zero-costs-you-10-minutes-per-request"><img src="/ai/kubernetes-gpu-autoscaling-why-scale-to-zero-costs-you-10-minutes-per-request/thumbnail.jpg" style="width:50%; float:right; padding: 10px"></a>
-
-## [Kubernetes GPU Autoscaling: Why Scale to Zero Costs You 10 Minutes Per Request](/ai/kubernetes-gpu-autoscaling-why-scale-to-zero-costs-you-10-minutes-per-request)
-
-The same question, to the same model, on the same cluster. Four seconds one time, and over ten minutes the next, with nothing broken in between and nobody having touched a line of configuration.
-
-That is the price of turning a GPU off when nobody is using it, and turning it off is the only way to stop paying for it, because the cloud charges you for the machine whether or not anything is running on it. The same ten minutes governs the other direction too. A second replica has to be asked for long before the traffic that needs it arrives, because it will not turn up in time to serve it.
-
-So this is that trade, measured rather than argued. What scale to zero actually saves, what those ten minutes are made of, which parts of them you can attack, and when you have to ask for more.
-
-**[Full article >>](/ai/kubernetes-gpu-autoscaling-why-scale-to-zero-costs-you-10-minutes-per-request)**
 
 ---
