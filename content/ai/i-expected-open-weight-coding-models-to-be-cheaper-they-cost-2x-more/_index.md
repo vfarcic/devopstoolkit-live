@@ -1,7 +1,7 @@
 
 +++
 title = "I Expected Open-Weight Coding Models to Be Cheaper. They Cost 2x More"
-date = 2026-12-07T16:00:00+00:00
+date = 2026-12-07T15:00:00+00:00
 draft = false
 +++
 
