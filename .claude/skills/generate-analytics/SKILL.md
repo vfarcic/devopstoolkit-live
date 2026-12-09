@@ -99,10 +99,10 @@ GET https://youtubeanalytics.googleapis.com/v2/reports
   &startDate=${START}
   &endDate=${END}
   &dimensions=creatorContentType
-  &metrics=averageViewDuration,likes,comments,shares,views
+  &metrics=averageViewDuration,likes,comments,shares,views,engagedViews
 ```
 
-Rows are `[creatorContentType, averageViewDuration, likes, comments, shares, views]`. **Keep only the row where `creatorContentType == "videoOnDemand"`** (this excludes Shorts and live streams).
+Rows are `[creatorContentType, averageViewDuration, likes, comments, shares, views, engagedViews]`. **Keep only the row where `creatorContentType == "videoOnDemand"`** (this excludes Shorts and live streams).
 
 ## Step 3: Format the markdown block
 
@@ -156,7 +156,7 @@ xychart-beta horizontal
 | Likes | {N} |
 | Comments | {N} |
 | Shares | {N} |
-| Engagement Rate | {X.XX}% |
+| Engagement Rate (per engaged view) | {X.XX}% |
 
 <!-- SPONSOR_ANALYTICS_END -->
 ```
@@ -169,7 +169,7 @@ xychart-beta horizontal
 - **Countries** — friendly names only for: `US: United States, IN: India, GB: United Kingdom, DE: Germany, CA: Canada, BR: Brazil, AU: Australia, NL: Netherlands, FR: France, PL: Poland`. **For any other code, keep the raw two-letter code as-is** (e.g. `IL`, `JP`). Percentages with one decimal.
 - **yMax for both horizontal charts** — `((floor(maxPercentage/10) + 1) * 10)`, with a floor of 10. So 34.4 → 40, 7.5 → 10, 22.0 → 30.
 - **Avg Watch Time** — `averageViewDuration` is seconds (float). Render as `{m}m {s}s` (e.g. `5m 34s`). If minutes is 0, render `{s}s`.
-- **Engagement Rate** — `(likes + comments) / views * 100`, two decimals, trailing `%`.
+- **Engagement Rate** — `(likes + comments) / engagedViews * 100`, two decimals, trailing `%`. Engaged views, not views: since 2026-08-24 YouTube counts a view at playback start, which inflates the denominator (the views-based rate fell from ~2.2% to ~0.8%, against ~1.8% per engaged view). Engaged views keep it comparable with the rates before the change (decided Dec 2026).
 
 ## Step 4: Replace the block in the sponsor page
 
