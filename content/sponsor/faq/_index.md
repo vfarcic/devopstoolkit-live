@@ -9,11 +9,11 @@ Answers to the questions sponsors ask most often. The options and prices are on 
 
 ### What does it cost? {#cost}
 
-A dedicated video is **$5,000** (4,300€). A video on a broader topic that features your product is **$3,000**. A 60+ second ad inside a video is **$1,000** (850€).
+A dedicated video is **$5,000** (4,600€). A video on a broader topic that features your product is **$3,000** (2,750€). A 60+ second ad inside a video is **$1,000** (900€).
 
 ### Can our product appear in a video about a broader topic instead of a dedicated review? {#topic-video}
 
-Yes, and it's often the better fit. The video is about a subject, and your product is the tool I use to show the points I'm making. It costs $3,000.
+Yes, and it's often the better fit. The video is about a subject, and your product is the tool I use to show the points I'm making. It costs $3,000 (2,750€).
 
 ### Do you offer discounts? {#discounts}
 
@@ -113,7 +113,7 @@ Our company (Spain) sends you an invoice after the video is published, and payme
 
 Your company name, address, VAT or tax ID (an EIN for US companies), and the email the invoice should go to. Without a tax ID, we have to add 21% Spanish VAT. We can provide a tax-residence certificate and fill in your tax forms.
 
-### Can we pay through Rakuten, impact.com or another platform? {#platforms}
+### Can we pay through an affiliate or payment platform? {#platforms}
 
 Yes, but we still issue an invoice.
 
