@@ -107,7 +107,7 @@ I don't track anything outside YouTube. About four weeks after the video is publ
 
 ### How and when do we pay? {#how-to-pay}
 
-Our company (Spain) sends you an invoice after the video is published, and payment within 15 to 30 days is fine. The fee is in USD or EUR. Companies in the EU can be invoiced in euros to avoid conversion fees on both sides.
+Our company (Spain) sends you an invoice after the video is published, and payment within 15 to 30 days is fine. You can pay by bank transfer or PayPal. The fee is in USD or EUR. Companies in the EU can be invoiced in euros to avoid conversion fees on both sides.
 
 ### What do you need for the invoice? {#invoice}
 
