@@ -5,6 +5,17 @@ title = ""
 
 # Latest Posts
 
+<a href="/devops/agentic-ai-for-devops-sre-and-platform-engineers-explained"><img src="/devops/agentic-ai-for-devops-sre-and-platform-engineers-explained/thumbnail.jpg" style="width:50%; float:right; padding: 10px"></a>
+
+## [Agentic AI for DevOps, SRE, and Platform Engineers Explained](/devops/agentic-ai-for-devops-sre-and-platform-engineers-explained)
+
+With agentic AI doing most of the work, DevOps engineers, SREs, and platform engineers stop being operators and start managing agents. Agents become the interface to the platform, which is why Kubernetes-style APIs, dry runs and admission policies matter more than portals. Forms give way to temporary UIs generated for each investigation, and watcher agents in production earn their autonomy from error budgets.
+
+**[Full article >>](/devops/agentic-ai-for-devops-sre-and-platform-engineers-explained)**
+
+---
+
+
 <a href="/security/one-commit-made-claude-code-leak-my-secrets-openappa-blocked-it"><img src="/security/one-commit-made-claude-code-leak-my-secrets-openappa-blocked-it/thumbnail.jpg" style="width:50%; float:right; padding: 10px"></a>
 
 ## [One Commit Made Claude Code Leak My Secrets. OpenAPPA Blocked It.](/security/one-commit-made-claude-code-leak-my-secrets-openappa-blocked-it)
@@ -14,6 +25,7 @@ One sentence in a Git commit message was enough to make Claude Code leak secrets
 **[Full article >>](/security/one-commit-made-claude-code-leak-my-secrets-openappa-blocked-it)**
 
 ---
+
 
 
 <a href="/ai/i-expected-open-weight-coding-models-to-be-cheaper-they-cost-2x-more"><img src="/ai/i-expected-open-weight-coding-models-to-be-cheaper-they-cost-2x-more/thumbnail.jpg" style="width:50%; float:right; padding: 10px"></a>
@@ -28,6 +40,7 @@ Open-weight models have a reputation for being cheaper alternatives to proprieta
 
 
 
+
 <a href="/ci-cd/i-moved-my-ai-agents-ci-from-github-actions-to-rwx-nearly-3x-faster"><img src="/ci-cd/i-moved-my-ai-agents-ci-from-github-actions-to-rwx-nearly-3x-faster/thumbnail.jpg" style="width:50%; float:right; padding: 10px"></a>
 
 ## [I Moved My AI Agents' CI From GitHub Actions to RWX. Nearly 3x Faster](/ci-cd/i-moved-my-ai-agents-ci-from-github-actions-to-rwx-nearly-3x-faster)
@@ -37,6 +50,7 @@ After AI agents pushed a development server to load averages of 60–80 on 16 co
 **[Full article >>](/ci-cd/i-moved-my-ai-agents-ci-from-github-actions-to-rwx-nearly-3x-faster)**
 
 ---
+
 
 
 
@@ -55,6 +69,7 @@ Running a single AI agent is easy to supervise — you're right there, watching 
 
 
 
+
 <a href="/devops/ai-agents-in-kubernetes-without-laptop-credentials-feat-kaop"><img src="/devops/ai-agents-in-kubernetes-without-laptop-credentials-feat-kaop/thumbnail.jpg" style="width:50%; float:right; padding: 10px"></a>
 
 ## [AI Agents in Kubernetes Without Laptop Credentials (feat. KAOP)](/devops/ai-agents-in-kubernetes-without-laptop-credentials-feat-kaop)
@@ -64,6 +79,7 @@ Running AI agents on your laptop works fine for one person — but what happens 
 **[Full article >>](/devops/ai-agents-in-kubernetes-without-laptop-credentials-feat-kaop)**
 
 ---
+
 
 
 
@@ -86,6 +102,7 @@ As AI agents take on more work and autonomy, the challenge shifts away from writ
 
 
 
+
 <a href="/bedtime/the-true-origin-of-kubernetes-and-why-google-gave-it-away"><img src="/bedtime/the-true-origin-of-kubernetes-and-why-google-gave-it-away/thumbnail.jpg" style="width:50%; float:right; padding: 10px"></a>
 
 ## [The True Origin of Kubernetes (And Why Google Gave It Away)](/bedtime/the-true-origin-of-kubernetes-and-why-google-gave-it-away)
@@ -95,6 +112,7 @@ Before Kubernetes, servers had names, engineers had nightmares, and Google had a
 **[Full article >>](/bedtime/the-true-origin-of-kubernetes-and-why-google-gave-it-away)**
 
 ---
+
 
 
 
@@ -119,6 +137,7 @@ Managing a fleet of 45 AI coding agents across three machines sounds overwhelmin
 
 
 
+
 <a href="/ai/how-i-run-ai-agents-in-the-cloud-without-leaving-claude-code-with-aether"><img src="/ai/how-i-run-ai-agents-in-the-cloud-without-leaving-claude-code-with-aether/thumbnail.jpg" style="width:50%; float:right; padding: 10px"></a>
 
 ## [How I Run AI Agents in the Cloud Without Leaving Claude Code (with Aether)](/ai/how-i-run-ai-agents-in-the-cloud-without-leaving-claude-code-with-aether)
@@ -126,22 +145,5 @@ Managing a fleet of 45 AI coding agents across three machines sounds overwhelmin
 Running AI agents at scale doesn't require buying bigger hardware — it requires smarter resource allocation. In this post, the focus is on a hybrid approach: keeping a dedicated local machine for steady-state agent work, then renting cloud machines (via Aether) to handle the overflow. Using Agent Deck to manage a fleet of agents locally, the demo shows how a single prompt can spin up nine agents across a PRD and multiple issues, and how another prompt can dispatch ten more tasks to remote microVMs — all from the same client agent, without ever touching a web dashboard.
 
 **[Full article >>](/ai/how-i-run-ai-agents-in-the-cloud-without-leaving-claude-code-with-aether)**
-
----
-
-
-
-
-
-
-
-
-<a href="/ai/ai-pentesting-found-real-kubernetes-exploits-in-3-hours"><img src="/ai/ai-pentesting-found-real-kubernetes-exploits-in-3-hours/thumbnail.jpg" style="width:50%; float:right; padding: 10px"></a>
-
-## [AI Pentesting Found Real Kubernetes Exploits in 3 Hours for $2](/ai/ai-pentesting-found-real-kubernetes-exploits-in-3-hours)
-
-Security testing that once took weeks and thousands of dollars now takes a few hours and costs under two dollars — and in this post, you'll see exactly how. Using an open-source AI penetration testing tool called Shannon, a real Kubernetes-hosted application gets attacked, exploited, and fully reported on while the developer barely lifts a finger. The tool reads source code and attacks the live app simultaneously, and critically, it only reports what it could actually exploit — no noise, no false positives to chase down.
-
-**[Full article >>](/ai/ai-pentesting-found-real-kubernetes-exploits-in-3-hours)**
 
 ---
