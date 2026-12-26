@@ -123,9 +123,9 @@ Yes, as long as they don't contradict anything on this page or the [sponsorship 
 
 ## Working with agencies {#agencies}
 
-### We're an agency without a brand yet. Can we add you to our roster? {#roster}
+### Can you add me to your roster? {#roster}
 
-Sure. Once you have a specific brand, send the details and we'll take it from there.
+No. Nobody represents me or the channel, so please don't pitch it to brands. If a brand you already work for asks you to find creators, send me its name and brief, and we'll work on it together.
 
 ### Several agencies contacted you about the same brand. {#duplicates}
 
